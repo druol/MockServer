@@ -1,6 +1,9 @@
 import sqlite3
 import json
 
+print("Hello world")
+
+
 class DatabaseManager:
    
     def __init__(self, db_name: str, json_path: str):
